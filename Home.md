@@ -1,1 +1,1 @@
-Welcome to the entry-hw wiki!
+entry-hw 작업과 관련해서 기록해야 할 사항들을 여기에 남겨둡니다.
