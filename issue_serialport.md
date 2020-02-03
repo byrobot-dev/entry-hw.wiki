@@ -1,3 +1,5 @@
+_**2020.2.3**_
+
 ### serialport 이슈
 
 > C:\Program Files\nodejs>npm --version
