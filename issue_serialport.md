@@ -3,7 +3,9 @@
 
 아래 이슈 이후 엔트리 하드웨어를 1.9.2에서 1.9.3으로 업데이트한 브랜치를 머지한 이후에 빌드가 또 안됨.
 
-node_modules 폴더를 통째로 다 지우고 아래의 명령을 차례로 실행함
+yarn, yarn start, npm install, npm run start 등등 아무리 실행해도 실행이 안되는 상태
+
+결국 node_modules 폴더를 통째로 다 지우고 아래의 명령을 차례로 실행함
 
 > yarn
 >
