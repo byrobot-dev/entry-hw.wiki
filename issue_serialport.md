@@ -35,6 +35,31 @@ yarn, yarn start, npm install, npm run start 등등 아무리 실행해도 실�
 
 앞으로 남은 작업 기간동안 절대로 Merge는 하지 않으리라
 
+아래는 실제 명령을 실행한 것
+> npm
+>
+> npx electron-rebuild
+>
+> npx electron-rebuild -f
+>
+> yarn
+>
+> yarn start
+>
+> npx electron-rebuild -f
+>
+> yarn
+>
+> npm rebuild
+>
+> npm run start
+>
+>  npx electron-rebuild -f
+>
+> yarn
+>
+> yarn start
+
 <br>
 <br>
 
